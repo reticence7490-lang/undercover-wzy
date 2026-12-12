@@ -1,0 +1,25 @@
+{
+  "name": "undercover-wzy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "谁是卧底 · 浏览器版：6 人局，AI 扮演其他玩家，可接 Dify 也可本地离线玩",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "core-js": "^3.8.3",
+    "vue": "^3.2.13"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-service": "~5.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
